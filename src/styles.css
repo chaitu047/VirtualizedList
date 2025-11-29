@@ -1,0 +1,10 @@
+.container {
+  background-color: grey;
+  overflow: auto;
+}
+
+.item {
+  background-color: coral;
+  border-top: 5px solid gray;
+  width: 100%;
+}
